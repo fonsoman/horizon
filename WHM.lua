@@ -613,7 +613,7 @@ local sets = {
     PreCastCure = {
         Main = 'Rucke\'s rung',
         Feet = 'Rostrum Pumps', --'Cure Clogs',
-        Ear2 = 'Loq. Earring'
+        Ear2 = 'Loquac. Earring'
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Conserve MP
