@@ -37,7 +37,7 @@ local sets = {
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Hierarch Belt', -- MP 48
         Legs = 'Cleric\'s Pantaln.', -- MP 17
-        Feet = 'Cleric\'s Duckbills' -- MP 18
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
 	--[[-----------------------------------------------------------------------------------
         Equipsets: Idle Standard lv 60 cap
@@ -177,7 +177,7 @@ local sets = {
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Hierarch Belt', -- MP 48
         Legs = 'Cleric\'s Pantaln.', -- MP 17
-        Feet = 'Rostrum Pumps', -- MP 30
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle PDT
@@ -203,7 +203,7 @@ local sets = {
         Back = 'Cheviot Cape', -- PDT -5%, DEF 5
         Waist = '',
         Legs = 'Wonder Braccae', -- HP 21, DEF 12
-        Feet = '',
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT
@@ -226,7 +226,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%, DEF 5
         Waist = 'Cleric\'s Belt', -- MP 40
         Legs = 'Mahatma Slops', -- DEF 39, Emnity -4
-        Feet = 'Rostrum Pumps',
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
 	    --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Wind
@@ -274,7 +274,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Earth Belt', -- Lightning +20
         Legs = 'Cleric\'s Pantaln.',
-        Feet = 'Cleric\'s Duckbills'
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Tiamat
@@ -311,9 +311,9 @@ local sets = {
         Head = 'Nashira Turban', --
         Neck = '9999\'s Broken Collar', --
         Ear1 = 'Novia Earring',
-        Ear2 = 'Static Earring', -- MDB 2, MND 2
+        Ear2 = 'Diabolos\'s Earring', -- Accuracy +3 when not Dark Weather
         Body = 'Cleric\'s Bliaut', --
-        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
+        Hands = 'Nashira Gages', -- Haste 1%, DEF 18
         Ring1 = 'Jelly Ring', --
         Ring2 = 'Kshama Ring No.2', -- DEX 3, Acc 2
         Back = 'Cheviot Cape', -- PDT -5%, DEF 5

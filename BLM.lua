@@ -37,7 +37,7 @@ local sets = {
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Hierarch Belt', -- MP 48, DEF 3
         Legs = 'Sorcerer\'s Tonban', -- MP 13, DEF 30, Emnity -2
-        Feet = 'Rostrum Pumps', -- MP 30, DEF 20
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
 	--[[-----------------------------------------------------------------------------------
         Equipsets: Idle Standard lv 60 cap
@@ -177,7 +177,7 @@ local sets = {
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Hierarch Belt', -- MP 48
         Legs = 'Wizard\'s Tonban', -- MP 14
-        Feet = 'Rostrum Pumps', -- MP 30
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle PDT
@@ -203,7 +203,7 @@ local sets = {
         Back = 'Cheviot Cape', -- PDT -5%, DEF 5
         Waist = 'Sorcerer\'s Belt', -- DEF 4, HP 20
         Legs = 'Wonder Braccae', -- HP 21, DEF 12
-        Feet = 'Src. Sabots +1', -- DEF 15, MP 18
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT
@@ -226,7 +226,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Sorcerer\'s Belt', -- HP 20
         Legs = 'Mahatma Slops', -- INT 8
-        Feet = 'Src. Sabots +1', -- INT 3, MP 18
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Wind
@@ -274,7 +274,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Earth Belt', -- Lightning +20
         Legs = 'Mahatma Slops', -- INT +8
-        Feet = 'Src. Sabots +1', -- INT 3, MP 18
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
         --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Tiamat

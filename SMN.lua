@@ -15,7 +15,7 @@ local sets = {
 		Back = 'Summoner\'s Cape',
 		Waist = 'Hierarch Belt',
 		Legs = 'Summoner\'s Spats',
-		Feet = 'Summoner\'s Pgch.'
+		Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
 	},
 
 	Idle_50 =  {
@@ -109,7 +109,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%, DEF 5
         Waist = 'Earth Belt', -- 
         Legs = 'Mahatma Slops', -- DEF 39, Emnity -4
-        Feet = 'Summoner\'s Pgch.',
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
 	--[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Wind
@@ -155,7 +155,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Earth Belt', -- Lightning +20
         Legs = 'Mahatma Slops', -- INT +8
-        Feet = 'Summoner\'s Pgch.',
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
     },
 	    --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Water
