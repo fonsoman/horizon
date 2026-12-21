@@ -135,7 +135,7 @@ local sets = {
         Ring2 = 'Astral Ring', -- MP 25
         Back = 'Cotton Cape', --
         Waist = 'Mrc.Cpt. Belt', --
-        Legs = 'Seer\'s Slacks +1', --
+        Legs = 'Baron\'s Slops', --
         Feet = 'Seer\'s Pumps', --
     },
     --[[-----------------------------------------------------------------------------------
@@ -195,7 +195,7 @@ local sets = {
         Head = 'Wizard\'s Petasos', -- DEF 20 MP 25 INT 4
         Neck = 'Black Neckerchief', -- DEF 2
         Ear1 = 'Reraise Earring', -- PEVA 2
-        Ear2 = 'Reraise Earring', -- PEVA 2
+        Ear2 = 'Merman\'s Earring', -- MDT -2%
         Body = 'Sorcerer\'s Coat', -- Refresh 1, MP 12 DEF 41
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Bomb Queen Ring', -- HP 75
@@ -336,7 +336,7 @@ local sets = {
         Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Wizard\'s Petasos', --
-        Neck = 'Uggalepih Pendant',
+        Neck = 'Jeweled Collar', -- Fire +10
         Ear1 = 'Ruby Earring', -- Fire +10
         Ear2 = 'Ruby Earring', -- Fire +10
         Body = 'Sorcerer\'s Coat', -- Refresh 1, MP 12 DEF 41
@@ -451,10 +451,10 @@ local sets = {
         Ammo = 'Sweet Sachet',
         Head = 'Wizard\'s Petasos',
         Neck = 'Philomath Stole',
-        Ear1 = 'Moldavite Earring',
-        Ear2 = 'Abyssal Earring',
+        Ear1 = 'Novio Earring', -- MAB 7
+        Ear2 = 'Moldavite Earring', -- MAB 5
         Body = 'Igqira Weskit', -- MAB 6, Elem 5, Conserve 2
-        Hands = 'Errant Cuffs', -- INT 5
+        Hands = 'Zenith Mitts', -- MAB 5
         Ring1 = 'Tamas Ring',
         Ring2 = 'Snow Ring', -- INT 5
         Back = 'Rainbow Cape', --INT 3
@@ -501,8 +501,8 @@ local sets = {
         Ear2 = 'Morion Earring',
         Body = 'Errant Hpl.', -- INT 10
         Hands = 'Src. Gloves +1', -- Dark 12
+        Ring1 = 'Tamas Ring', -- INT 5, Emnity -3
         Ring2 = 'Snow Ring', -- INT 5
-        Ring2 = 'Tamas Ring', --
         Back = 'Merciful Cape', -- Dark 5
         Waist = 'Sorcerer\'s Belt', -- INT 6
         Legs = 'Wizard\'s Tonban',
@@ -535,7 +535,7 @@ local sets = {
         Ear1 = 'Morion Earring',
         Ear2 = 'Abyssal Earring',
         Body = 'Errant Hpl.', -- INT 10
-        Hands = 'Errant Cuffs', -- INT 5
+        Hands = 'Src. Gloves +1', -- Dark 12
         Ring1 = 'Tamas Ring',
         Ring2 = 'Snow Ring', -- INT 5
         Back = 'Merciful Cape', -- Dark 5
@@ -678,7 +678,7 @@ local sets = {
         Ammo = 'Hedgehog Bomb', -- Emnity -1
         Head = 'Igqira Tiara',
         Neck = 'Enfeebling Torque',
-        Ear1 = 'Geist Earring', -- MND 1
+        Ear1 = 'Static Earring', -- MND 2, MDB 2
         Ear2 = 'Abyssal Earring',
         Body = 'Errant Hpl.', -- MND 10
         Hands = 'Devotee\'s Mitts', -- MND 5
@@ -860,8 +860,8 @@ local Idle = {
 	[2] = 'MP',
 	[3] = 'PDT',
 	[4] = 'MDT',
-    [5] = 'MDT_Wind',
-    [6] = 'MDT_Lightning'
+    [5] = 'MDT_Fafnir',
+    [6] = 'MDT_Behemoth'
 }
 local Elemental = {
 	[1] = 'Standard',
@@ -945,9 +945,16 @@ local Settings = {
 	Elemental = 1,
 	SorcRing = 1,
 	MagicBurst = 1,
+    SpiritLantern = 1,
     Helm = 1,
 	RestSet = 1,
 }
+
+local function HasSpikes()
+    return (gData.GetBuffCount('Blaze Spikes') > 0)
+        or (gData.GetBuffCount('Ice Spikes') > 0)
+        or (gData.GetBuffCount('Shock Spikes') > 0);
+end
 
 --[[-----------------------------------------------------------------------------------
     Spell Groupings
@@ -1152,6 +1159,19 @@ profile.HandleCommand = function(args)
 	end	
 
     --[[-----------------------------------------------------------------------------------
+        HandleCommand: Toggle Spirit Lantern Lock
+    --]]-----------------------------------------------------------------------------------
+	if (args[1] == 'spiritlantern') then
+		if (Settings.SpiritLantern == 1) then
+			Settings.SpiritLantern = 2;
+			gFunc.Message('Spirit Lantern: Locked');
+		else
+			Settings.SpiritLantern = 1;
+			gFunc.Message('Spirit Lantern: Unlocked');
+		end
+	end
+
+    --[[-----------------------------------------------------------------------------------
         HandleCommand: Cycle HELM gearsets
     --]]-----------------------------------------------------------------------------------
     if (args[1] == 'helm') then
@@ -1202,6 +1222,9 @@ profile.HandleDefault = function()
         end
     elseif (player.Status == 'Engaged') then
         gFunc.EquipSet('Engaged');
+        if (player.MainJobSync == 75) and HasSpikes() then
+            gFunc.Equip('Ring2', 'Opuntia Hoop');
+        end
 	else
 		if (Settings.Helm == 1) then
 			if (Settings.Idle == 1) then
@@ -1215,8 +1238,14 @@ profile.HandleDefault = function()
 						end
 					elseif (player.MP >= (CurrentStats.MP + GearsetStats.PDT.MP - 35)) then
 						gFunc.EquipSet(sets.Idle_Standard);
+                        if HasSpikes() then
+                            gFunc.Equip('Ring2', 'Opuntia Hoop');
+                        end
 					else
 						gFunc.EquipSet(sets.Idle_PDT);
+                        if HasSpikes() then
+                            gFunc.Equip('Ring2', 'Opuntia Hoop');
+                        end
 					end
 					if (environ.Time < 18.00 and environ.Time > 6.00) then
 						gFunc.Equip('Ammo', 'Fenrir\'s Stone');
@@ -1252,6 +1281,9 @@ profile.HandleDefault = function()
                 end
             else
 				gFunc.EquipSet('Idle_' .. Idle[Settings.Idle]);
+                if (Settings.Idle == 3) and (player.MainJobSync == 75) and HasSpikes() then
+                    gFunc.Equip('Ring2', 'Opuntia Hoop');
+                end
 			end
 
             if (gcinclude.CityZones:contains(environ.Area)) then
@@ -1283,6 +1315,10 @@ profile.HandleDefault = function()
             gFunc.EquipSet('Idle_' .. Idle[Settings.Idle]);
         end
 	end
+
+    if (Settings.SpiritLantern == 2) and (Settings.Helm ~= 2) and (player.MainJobSync >= 61) then
+        gFunc.Equip('Ammo', 'Spirit Lantern');
+    end
 
 end
 
@@ -1325,6 +1361,9 @@ profile.HandlePrecast = function()
 	if (player.SubJob == 'RDM') and not isHPDown then
         gFunc.Equip('Back', 'Warlock\'s Mantle');
     end
+    if (Settings.SpiritLantern == 2) and (player.MainJobSync >= 61) then
+        gFunc.Equip('Ammo', 'Spirit Lantern');
+    end
 end
 
 --[[-----------------------------------------------------------------------------------
@@ -1345,23 +1384,31 @@ profile.HandleMidcast = function()
 	-- 	gFunc.InterimEquipSet(sets.Idle_PDT);
 	-- end
 
+    local interimSet;
     if (Settings.Idle == 4) then
         if (environ.Area == "Behemoth\'s Dominion") then
-            gFunc.InterimEquipSet(sets.Idle_MDT_Behemoth);
+            interimSet = sets.Idle_MDT_Behemoth;
         elseif (environ.Area == "Dragon\'s Aery") then
-            gFunc.InterimEquipSet(sets.Idle_MDT_Fafnir);
+            interimSet = sets.Idle_MDT_Fafnir;
         elseif (environ.Area == "Attohwa Chasm") or (environ.Area == "Mount Zhayolm") then
-            gFunc.InterimEquipSet(sets.Idle_MDT_Tiamat);
+            interimSet = sets.Idle_MDT_Tiamat;
         elseif (environ.Area == "Jugner Forest") then
-            gFunc.InterimEquipSet(sets.Idle_MDT_Water);
+            interimSet = sets.Idle_MDT_Water;
         elseif (environ.Area == "Uleguerand Range") then
-            gFunc.InterimEquipSet(sets.Idle_MDT_Ice);
+            interimSet = sets.Idle_MDT_Ice;
         else
-            gFunc.InterimEquipSet(sets.Idle_MDT);
+            interimSet = sets.Idle_MDT;
         end
     else
-        gFunc.InterimEquipSet('Idle_' .. Idle[Settings.Idle]);
+        interimSet = sets['Idle_' .. Idle[Settings.Idle]];
     end
+    if (player.MainJobSync == 75) and HasSpikes() and (Settings.Idle == 1 or Settings.Idle == 3) then
+        interimSet = gFunc.Combine(interimSet, { Ring2 = 'Opuntia Hoop' });
+    end
+    if (Settings.SpiritLantern == 2) and (player.MainJobSync >= 61) then
+        interimSet = gFunc.Combine(interimSet, { Ammo = 'Spirit Lantern' });
+    end
+    gFunc.InterimEquipSet(interimSet);
 
     --[[-----------------------------------------------------------------------------------
         HandleMidcast: MaxMP - Keep equipset the same so you don't waste MP
@@ -1518,6 +1565,10 @@ profile.HandleMidcast = function()
 			end
 		end
 	end
+
+    if (Settings.SpiritLantern == 2) and (player.MainJobSync >= 61) then
+        gFunc.Equip('Ammo', 'Spirit Lantern');
+    end
 
 end
 

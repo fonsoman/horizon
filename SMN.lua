@@ -3,11 +3,12 @@ local profile = {};
 local sets = {
 	Idle = {
 		Main = 'Kirin\'s Pole', -- MP 20 HP 20
+		Sub = 'Bugard Strap +1', -- MP 10, INT/MND/CHR 1
 		Ammo = 'Hedgehog Bomb', -- MP 30
 		Head = 'Faerie Hairpin',
 		Neck = 'Uggalepih Pendant',
-		Ear1 = 'Geist Earring',
-		Ear2 = 'Morion Earring',
+		Ear1 = 'Loquac. Earring', -- MP 30
+		Ear2 = 'Astral Earring', -- MP 25
 		Body = 'Yinyang Robe',
 		Hands = 'Zenith Mitts',
 		Ring1 = 'Tamas Ring',
@@ -25,7 +26,7 @@ local sets = {
         Neck = 'Black Neckerchief', --
         Ear1 = 'Geist Earring', -- MP 5, MND 1
         Ear2 = 'Morion Earring', -- MP 4
-        Body = 'Ryl.Sqr. Robe', --
+        Body = 'Austere Robe', -- Perp -1, BP Delay -3
         Hands = 'Carbuncle Mitts', --
         Ring1 = 'Tamas Ring', -- MP 20
         Ring2 = 'Ether Ring', -- MP 30
@@ -38,7 +39,7 @@ local sets = {
 	Idle_40 =  {
 	    Main = 'Kukulcan\'s Staff', -- MP 30
         Ammo = 'Sweet Sachet', -- 
-		Head = 'Lgn. Circlet', -- MP 5
+		Head = 'Republic Circlet', -- DEF 12, Wind/Earth +4
         Neck = 'Black Neckerchief', --
         Ear1 = 'Geist Earring', -- MP 5, MND 1
         Ear2 = 'Morion Earring', -- MP 4
@@ -56,7 +57,7 @@ local sets = {
 	    Main = 'Yew Wand +1', -- 
         Sub  = 'Beater\'s Aspis', -- DEF 3
         Ammo = 'Sweet Sachet', -- 
-		Head = 'Dodge Headband', --
+		Head = 'Seer\'s Crown +1', -- INT 3
         Neck = 'Black Neckerchief', --
         -- Ear1 = '', --
         Ear2 = 'Morion Earring', -- MP 4
@@ -81,7 +82,7 @@ local sets = {
         Body = 'Black Tunic', --
         Hands = 'Carbuncle Mitts', --
         Ring1 = 'Astral Ring', -- MP 25
-        Ring2 = 'Windurstian Ring', -- MP 3
+        Ring2 = 'Eremite\'s Ring', -- INT 2
         Back = 'Cotton Cape', --
         Waist = 'Friar\'s Rope', --
         Legs = 'Baron\'s Slops', --
@@ -97,10 +98,11 @@ local sets = {
 
     Idle_MDT = {
         Main = 'Terra\'s Staff',
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Nashira Turban',
         Neck = 'Fenrir\'s Torque',
-        Ear1 = 'Arete del Sol', -- Resist stun
+        Ear1 = 'Merman\'s Earring', -- MDT -2%
         Ear2 = 'Merman\'s Earring', -- MDT -2%
         Body = 'Yinyang Robe', -- Refresh 1
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
@@ -120,9 +122,10 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Fafnir = {
         Main = 'Aquilo\'s Staff', -- Wind +20, INT +5
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Nashira Turban',
-        Neck = 'Elemental Torque', -- Wind +5
+        Neck = 'Jeweled Collar', -- Wind +10
         Ear1 = 'Merman\'s Earring', -- MDT -2%
         Ear2 = 'Merman\'s Earring', -- MDT -2%
         Body = 'Yinyang Robe', -- Refresh 1
@@ -143,6 +146,7 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Behemoth = {
         Main = 'Terra\'s Staff', -- Lightning +20
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Green Ribbon +1', -- Lightning +10
         Neck = 'Jeweled Collar', -- Lightning +10
@@ -166,6 +170,7 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Water = {
         Main = 'Jupiter\'s Staff', -- Water +20
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Green Ribbon +1', -- Water +10
         Neck = 'Jeweled Collar', -- Water +10
@@ -189,6 +194,7 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Ice = {
         Main = 'Vulcan\'s Staff', -- Ice +20
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Green Ribbon +1', -- Ice +10
         Neck = 'Jeweled Collar', -- Ice +10
@@ -212,9 +218,10 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Tiamat = {
         Main = 'Water Staff', -- Fire +15
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Nashira Turban',
-        Neck = 'Uggalepih Pendant',
+        Neck = 'Jeweled Collar', -- Fire +10
         Ear1 = 'Ruby Earring', -- Fire +10
         Ear2 = 'Ruby Earring', -- Fire +10
         Body = 'Yinyang Robe', -- Refresh 1
@@ -236,18 +243,20 @@ local sets = {
 	
    Resting = {
 		Main = 'Pluto\'s Staff',
-        -- Head = '',
+		Sub = 'Bugard Strap +1',
+		Ammo = 'Hedgehog Bomb', -- MP 30
+		Head = 'Faerie Hairpin', -- MP 55
         Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Body = 'Errant Hpl.',
-        -- Hands = '',
-        --Ring1 = '',
-        --Ring2 = '',
+        Hands = 'Garden Bangles',
+        Ring1 = 'Tamas Ring',
+        Ring2 = 'Ether Ring', -- MP 30
         Ear1 = 'Relaxing Earring', -- hMP 2
         Ear2 = 'Boroka Earring', -- hMP 1
-        -- Back = '',
+        Back = 'Merciful Cape', -- MP 25
         Waist = 'Qiqirn Sash +1', -- hMP 3 MP 14
         Legs = 'Baron\'s Slops',
-        -- Feet = ''
+        Feet = 'Rostrum Pumps',
 	},
 
 	Resting_50 = {
@@ -274,23 +283,25 @@ local sets = {
 	
 	Cure = {
 		Main = 'Light Staff',
-		Ammo = 'Hedgehog Bomb', -- MP 30
-		Head = 'Bastokan Circlet',
-		Neck = 'Justice Badge',
-		Ear1 = 'Geist Earring',
-		Ear2 = 'Geist Earring',
-		Body = 'Errant Hpl.',
-		Hands = 'Mycophile Cuffs',
-		Ring1 = 'Tamas Ring',
-		Ring2 = 'Mana Ring',
-		Back = 'White Cape +1',
-		Waist = 'Friar\'s Rope',
-		Legs = 'Mahatma Slops',
-		Feet = 'Seer\'s Pumps +1' 
+		Sub = 'Bugard Strap +1',
+		Ammo = 'Hedgehog Bomb', -- MP 30, Enmity -1
+		Head = 'Nashira Turban', -- Enmity -5
+		Neck = 'Justice Badge', -- MND 3
+		Ear1 = 'Static Earring', -- MND 2, MDB 2
+		Ear2 = 'Novia Earring', -- Enmity -7
+		Body = 'Errant Hpl.', -- MND 10
+		Hands = 'Devotee\'s Mitts', -- MND 5
+		Ring1 = 'Tamas Ring', -- MND 5
+		Ring2 = 'Kshama Ring No.9', -- MND 3
+		Back = 'Rainbow Cape', -- MND 3
+		Waist = 'Penitent\'s Rope', -- MND 5
+		Legs = 'Mahatma Slops', -- MND 8
+		Feet = 'Errant Pigaches', -- MND 5
 	},
 	
 	Stoneskin = {
         Main = 'Kirin\'s Pole', -- MND 10
+        Sub = 'Bugard Strap +1',
         -- Ammo = 'Hedgehog Bomb',
         Head = 'Faerie Hairpin', -- MP 55
         Neck = 'Stone Gorget', -- Enhances Stoneskin
@@ -335,7 +346,7 @@ local sets = {
         Feet = 'Summoner\'s Pgch.', -- Avatar Atk +7
 		-- Neck = 'Smn. Torque', --+7 Skill
 		Ring2 = 'Evoker\'s Ring', --+10 Skill
-		Ear1 = 'Smn. Earring', --+3 Skill
+		-- Ear1 = 'Smn. Earring', --+3 Skill
 	},
 	
 	SummonSkill = {
@@ -616,7 +627,17 @@ profile.HandleDefault = function()
         end
 	else
 		if (Settings.Idle == 1) then
-			gFunc.EquipSet(gFunc.Combine(sets.Idle, sets.Perp));
+			if (player.MainJobSync == 75) then
+				gFunc.EquipSet(gFunc.Combine(sets.Idle, sets.Perp));
+			elseif (player.MainJobSync >= 50) then
+				gFunc.EquipSet(sets.Idle_50);
+			elseif (player.MainJobSync >= 40) then
+				gFunc.EquipSet(sets.Idle_40);
+			elseif (player.MainJobSync >= 30) then
+				gFunc.EquipSet(sets.Idle_30);
+			else
+				gFunc.EquipSet(sets.Idle_20);
+			end
 		elseif (Settings.Idle == 2) then
 			if (environ.Area == "Behemoth\'s Dominion") then
 				gFunc.EquipSet(sets.Idle_MDT_Behemoth);
@@ -635,49 +656,63 @@ profile.HandleDefault = function()
 			gFunc.EquipSet(gFunc.Combine(sets.Idle, sets.Perp));
 		end
 		
-		if pet.Status == 'Engaged' then
+		if (pet.Status == 'Engaged') and (player.MainJobSync >= 70) then
 			gFunc.EquipSet(sets.Assault);
 		end
 		
-		-- if (Settings.CurrentLevel < 51) then
-		-- 	gFunc.Equip('Main', 'Dragon Staff');
-		-- elseif Settings.CurrentLevel == 75 then
-		-- 	gFunc.Equip('Main', 'Bahamut\'s Staff');
 		if (pet.Name == 'Carbuncle') then
-			gFunc.Equip('Main','Light Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Light Staff');
+			end
 			gFunc.Equip('Hands','Carbuncle Mitts');
 			petElement = 'Light';
 		elseif (pet.Name == 'LightSpirit') then
-			gFunc.Equip('Main','Light Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Light Staff');
+			end
 			petElement = 'Light';
 		elseif ((pet.Name == 'Ifrit') or (pet.Name == 'FireSpirit')) then
-			gFunc.Equip('Main','Vulcan\'s Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Vulcan\'s Staff');
+			end
 			petElement = 'Fire';
 		elseif ((pet.Name == 'Titan') or (pet.Name == 'EarthSpirit')) then
-			gFunc.Equip('Main','Terra\'s Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Terra\'s Staff');
+			end
 			petElement = 'Earth';
 		elseif ((pet.Name == 'Leviathan') or (pet.Name == 'WaterSpirit')) then
-			gFunc.Equip('Main','Water Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Water Staff');
+			end
 			petElement = 'Water';
 		elseif ((pet.Name == 'Garuda') or (pet.Name == 'WindSpirit')) then
-			gFunc.Equip('Main','Wind Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Wind Staff');
+			end
 			petElement = 'Wind';
 		elseif ((pet.Name == 'Shiva') or (pet.Name == 'IceSpirit')) then
-			gFunc.Equip('Main','Aquilo\'s Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Aquilo\'s Staff');
+			end
 			petElement = 'Ice';
 		elseif ((pet.Name == 'Ramuh') or (pet.Name == 'LightningSpirit')) then
-			gFunc.Equip('Main','Jupiter\'s Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Jupiter\'s Staff');
+			end
 			petElement = 'Thunder';
 		elseif ((pet.Name == 'Fenrir') or (pet.Name == 'Diabolos') or (pet.Name == 'DarkSpirit')) then
-			gFunc.Equip('Main','Pluto\'s Staff');
+			if (player.MainJobSync >= 51) then
+				gFunc.Equip('Main','Pluto\'s Staff');
+			end
 			petElement = 'Dark';
 		end
 		
-		if (environ.DayElement == petElement) then
+		if (environ.DayElement == petElement) and (player.MainJobSync >= 74) then
 			gFunc.Equip('Body','Summoner\'s Dblt.');
 		end
 		
-		if (environ.WeatherElement == petElement) then
+		if (environ.WeatherElement == petElement) and (player.MainJobSync >= 75) then
 			gFunc.Equip('Head','Summoner\'s Horn');
 		end
 	end
@@ -685,8 +720,13 @@ end
 
 profile.HandleAbility = function()
 	local action = gData.GetAction();
+	local player = gData.GetPlayer();
 	if action.Type:contains('Blood Pact') then
-		gFunc.EquipSet(sets.BPDelay);
+		if (player.MainJobSync >= 71) then
+			gFunc.EquipSet(sets.BPDelay);
+		elseif (player.MainJobSync >= 50) then
+			gFunc.Equip('Body', 'Austere Robe');
+		end
 	end
 end
 
@@ -705,8 +745,12 @@ end
 
 profile.HandlePrecast = function()
     local action = gData.GetAction();
+    local player = gData.GetPlayer();
 	
 	gFunc.EquipSet(sets.FastCast);
+	if (player.SubJob == 'RDM') then
+		gFunc.Equip('Back', 'Warlock\'s Mantle');
+	end
 	if action.Skill == 'Summoning' then
 		gFunc.Equip('Hands', 'Carbuncle\'s Cuffs');
 		gFunc.Equip('Feet', 'Evoker\'s Boots');

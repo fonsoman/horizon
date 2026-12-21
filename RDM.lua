@@ -24,32 +24,34 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_Standard = {
         Main = 'Terra\'s Staff', -- PDT -20%
-        Ammo = 'Fortune Egg', -- MP 1%
-        Head = 'Gold Hairpin',
-        Neck = 'Rep.Mythril Medal', --
-        Ear1 = 'Geist Earring', -- MP 5, MND 1
-        Ear2 = 'Morion Earring', -- MP 4
+        Sub = 'Bugard Strap +1', -- MP 10, INT/MND/CHR 1
+        Ammo = 'Hedgehog Bomb', -- MP 30, Enmity -1
+        Head = 'Faerie Hairpin', -- MP 55
+        Neck = 'Uggalepih Pendant', -- MP 20
+        Ear1 = 'Merman\'s Earring', -- MDT -2%
+        Ear2 = 'Merman\'s Earring', -- MDT -2%
         Body = 'Black Cotehardie', --
-        Hands = 'Seer\'s Mitts',
-        Ring1 = 'Tamas Ring', -- MP 20
-        Ring2 = 'Kshama Ring No.5', -- MP 5
-        Back = 'Black Cape +1', --
-        Waist = 'Penitent\'s Rope', --
-        Legs = 'Wonder Braccae',
-        Feet = 'Light Soleas',
+        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
+        Ring1 = 'Tamas Ring', -- MP 30, Enmity -5
+        Ring2 = 'Ether Ring', -- MP 30
+        Back = 'Rainbow Cape', -- INT 3, MND 3
+        Waist = 'Hierarch Belt', -- MP 48, DEF 3
+        Legs = 'Wonder Braccae', -- HP 21, DEF 12
+        Feet = 'Light Soleas', -- EVA 3
     },
 	--[[-----------------------------------------------------------------------------------
         Equipsets: Idle Standard lv 60 cap
     --]]-----------------------------------------------------------------------------------
     Idle_Standard_60 = {
         Main = 'Terra\'s Staff', -- PDT -20%
+        Sub = 'Bugard Strap +1', -- MP 10
         Ammo = 'Fortune Egg', -- MP 1%
         Head = 'Gold Hairpin',
         Neck = 'Rep.Mythril Medal', --
         Ear1 = 'Geist Earring', -- MP 5, MND 1
         Ear2 = 'Morion Earring', -- MP 4
         Body = 'Black Cotehardie', --
-        Hands = 'Seer\'s Mitts',
+        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2
         Ring1 = 'Tamas Ring', -- MP 20
         Ring2 = 'Kshama Ring No.5', -- MP 5
         Back = 'Black Cape +1', --
@@ -68,13 +70,13 @@ local sets = {
         Ear1 = 'Geist Earring', -- MP 5, MND 1
         Ear2 = 'Morion Earring', -- MP 4
         Body = 'Ryl.Sqr. Robe', --
-        Hands = 'Seer\'s Mitts +1', --
+        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2
         Ring1 = 'Tamas Ring', -- MP 20
         Ring2 = 'Kshama Ring No.5', -- MP 5
         Back = 'Skulker\'s Cape', --
         Waist = 'Mrc.Cpt. Belt', --
         Legs = 'Wonder Braccae', --
-        Feet = 'Seer\'s Pumps', --
+        Feet = 'Light Soleas', --
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle Standard lv 50 cap
@@ -88,13 +90,13 @@ local sets = {
         Ear1 = 'Geist Earring', -- MP 5, MND 1
         Ear2 = 'Morion Earring', -- MP 4
         Body = 'Ryl.Sqr. Robe', --
-        Hands = 'Seer\'s Mitts +1', --
+        Hands = 'Devotee\'s Mitts', -- MND 5, MP 8
         Ring1 = 'Tamas Ring', -- MP 20
         Ring2 = 'Kshama Ring No.5', -- MP 5
         Back = 'Skulker\'s Cape', --
         Waist = 'Mrc.Cpt. Belt', --
         Legs = 'Wonder Braccae', --
-        Feet = 'Seer\'s Pumps', --
+        Feet = 'Light Soleas', --
     },
 	--[[-----------------------------------------------------------------------------------
         Equipsets: Idle Standard lv 40 cap
@@ -106,12 +108,12 @@ local sets = {
         Head = 'Republic Circlet', --
         Neck = 'Stone Gorget', --
         Ear1 = 'Geist Earring', -- MP 5, MND 1
-        Ear2 = 'Black Earring', -- MP 4
+        Ear2 = 'Morion Earring', -- MP 4
         Body = 'Ryl.Sqr. Robe', --
         Hands = 'Scentless Armlets', --
         Ring1 = 'Tamas Ring', -- MP 20
         Ring2 = 'Ether Ring', -- MP 30
-        Back = 'Mist Silk Cape', --
+        Back = 'Black Cape +1', -- INT 3
         Waist = 'Mrc.Cpt. Belt', --
         Legs = 'Wonder Braccae', --
         Feet = 'Light Soleas', --
@@ -162,19 +164,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MP = {
         Main = 'Terra\'s Staff',
-        Ammo = 'Fortune Egg', -- MP 1%
+        Sub = 'Bugard Strap +1', -- MP 10
+        Ammo = 'Hedgehog Bomb', -- MP 30
         Head = 'Faerie Hairpin', -- MP 55
         Neck = 'Uggalepih Pendant', -- MP 20
         Ear1 = 'Loquac. Earring', -- MP 30
-        Ear2 = 'Geist Earring', -- MP 5
+        Ear2 = 'Astral Earring', -- MP 25
         Body = 'Black Cotehardie', --
         Hands = 'Zenith Mitts', -- MP 50
         Ring1 = 'Tamas Ring', -- MP 30
         Ring2 = 'Ether Ring', -- MP 30
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Hierarch Belt', -- MP 48
-        Legs = 'Wizard\'s Tonban', -- MP 14
-        Feet = 'Rostrum Pumps', -- MP 30
+        Legs = 'Mahatma Slops', -- DEF 39
+        Feet = 'Errant Pigaches', --
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle PDT
@@ -187,19 +190,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_PDT = {
         Main = 'Terra\'s Staff', -- PDT -20%
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
-        Head = 'Igqira Tiara', -- DEF 20, PEVA 10
+        Head = 'Nashira Turban', -- DEF 19
         Neck = 'Black Neckerchief', -- DEF 2
         Ear1 = 'Reraise Earring', -- PEVA 2
-        Ear2 = 'Reraise Earring', -- PEVA 2
-        Body = '',
+        Ear2 = 'Merman\'s Earring', -- MDT -2%
+        Body = 'Black Cotehardie',
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Bomb Queen Ring', -- HP 75
         Ring2 = 'Kshama Ring No.4', -- DEF 3, VIT 3
         Back = 'Cheviot Cape', -- PDT -5%, DEF 5
-        Waist = '',
+        Waist = 'Hierarch Belt', -- DEF 3, MP 48
         Legs = 'Wonder Braccae', -- HP 21, DEF 12
-        Feet = '',
+        Feet = 'Light Soleas', -- EVA 3
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT
@@ -209,19 +213,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT = {
         Main = 'Terra\'s Staff',
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
-        Head = 'Igqira Tiara', -- DEF 20, PEVA 10
+        Head = 'Nashira Turban',
         Neck = 'Uggalepih Pendant',
         Ear1 = 'Merman\'s Earring', -- MDT -2%
         Ear2 = 'Merman\'s Earring', -- MDT -2%
-        Body = 'Cleric\'s Bliaut', --
+        Body = 'Black Cotehardie', --
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Bomb Queen Ring', -- HP 75
         Ring2 = 'Merman\'s Ring', -- MDT -4%
         Back = 'Hexerei Cape', -- DT -3%, DEF 5
-        Waist = '',
+        Waist = 'Hierarch Belt',
         Legs = 'Mahatma Slops', -- DEF 39, Emnity -4
-        Feet = 'Rostrum Pumps',
+        Feet = 'Errant Pigaches',
     },
 	    --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Wind
@@ -232,19 +237,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Fafnir = {
         Main = 'Aquilo\'s Staff', -- Wind +20, INT +5
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Nashira Turban',
-        Neck = 'Elemental Torque', -- Wind +5
+        Neck = 'Jeweled Collar', -- Wind +10
         Ear1 = 'Merman\'s Earring', -- MDT -2%
         Ear2 = 'Merman\'s Earring', -- MDT -2%
-        Body = 'Cleric\'s Bliaut', --
+        Body = 'Black Cotehardie', --
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Bomb Queen Ring', -- HP 75
         Ring2 = 'Merman\'s Ring', -- MDT -4%
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Ice Belt', -- Wind +20
         Legs = 'Mahatma Slops', -- INT +8
-        Feet = 'Summoner\'s Pgch.',
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Behemoth
@@ -255,19 +261,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Behemoth = {
         Main = 'Terra\'s Staff', -- Lightning +15
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Green Ribbon +1', -- Lightning +10
         Neck = 'Jeweled Collar', -- Lightning +10
         Ear1 = 'Topaz Earring', -- Lightning +10
         Ear2 = 'Topaz Earring', -- Lightning +10
-        Body = 'Cleric\'s Bliaut', --
+        Body = 'Black Cotehardie', --
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Bomb Queen Ring', -- HP 75
         Ring2 = 'Malflash Ring', -- Lightning +10
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Earth Belt', -- Lightning +20
         Legs = 'Mahatma Slops', -- INT +8
-        Feet = 'Summoner\'s Pgch.',
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Water
@@ -278,6 +285,7 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Water = {
         Main = 'Jupiter\'s Staff', -- Water +20
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Green Ribbon +1', -- Water +10
         Neck = 'Jeweled Collar', -- Water +10
@@ -290,7 +298,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Lightning Belt', -- Water +20
         Legs = 'Mahatma Slops', -- INT +8
-        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Ice
@@ -301,6 +309,7 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Ice = {
         Main = 'Vulcan\'s Staff', -- Ice +20
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Green Ribbon +1', -- Ice +10
         Neck = 'Jeweled Collar', -- Ice +10
@@ -313,7 +322,7 @@ local sets = {
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Fire Belt', -- Ice +20
         Legs = 'Mahatma Slops', -- INT +8
-        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Tiamat
@@ -324,19 +333,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Idle_MDT_Tiamat = {
         Main = 'Water Staff', -- Fire +15
+        Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Nashira Turban',
-        Neck = 'Uggalepih Pendant',
+        Neck = 'Jeweled Collar', -- Fire +10
         Ear1 = 'Ruby Earring', -- Fire +10
         Ear2 = 'Ruby Earring', -- Fire +10
-        Body = 'Cleric\'s Bliaut', --
+        Body = 'Black Cotehardie', --
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Merman\'s Ring', -- MDT -4%
         Ring2 = 'Merman\'s Ring', -- MDT -4%
         Back = 'Hexerei Cape', -- DT -3%
         Waist = 'Water Belt', -- Fire +20
         Legs = 'Mahatma Slops', -- INT 8
-        Feet = 'Summoner\'s Pgch.',
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Engaged
@@ -344,20 +354,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Engaged = {
         Main = 'Broadsword +1',
-        Sub = '',
+        Sub = 'Numinous Shield', -- DEF 10, MP 10, MND 2, All Res +10
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
-        Head = 'Igqira Tiara', -- DEF 20, PEVA 10
+        Head = 'Nashira Turban', -- Haste 2%
         Neck = 'Black Neckerchief', -- DEF 2
-        Ear1 = 'Abyssal Earring', -- Scythe +5
+        Ear1 = 'Diabolos\'s Earring', -- Accuracy +3 when not Dark Weather
         Ear2 = 'Static Earring', -- MDB 2, MND 2
-        Body = '',
-        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
-        Ring1 = 'Tamas Ring', --
+        Body = 'Black Cotehardie',
+        Hands = 'Nashira Gages', -- Haste 1%, DEF 18
+        Ring1 = 'Kshama Ring No.8', -- STR 3, Atk 3
         Ring2 = 'Kshama Ring No.2', -- DEX 3, Acc 2
         Back = 'Hexerei Cape', -- DT -3%, DEF 5
-        Waist = '',
-        Legs = '',
-        Feet = '',
+        Waist = 'Hierarch Belt',
+        Legs = 'Wonder Braccae',
+        Feet = 'Light Soleas',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Elemental Standard
@@ -369,6 +379,7 @@ local sets = {
             Conserve MP: 2
     --]]-----------------------------------------------------------------------------------
     Elemental_Standard = {
+        Sub = 'Bugard Strap +1',
         Ammo = 'Sweet Sachet', -- INT 2
         Head = 'Nashira Turban', -- MAcc 5, Emnity -5
         Neck = 'Elemental Torque', -- Elem 7
@@ -377,11 +388,11 @@ local sets = {
         Body = 'Black Cotehardie',
         Hands = 'Zenith Mitts', -- MAB 5
         Ring1 = 'Tamas Ring', -- INT 5, Emnity -3
-        Ring2 = 'Kshama Ring No.5', -- INT 3
+        Ring2 = 'Snow Ring', -- INT 5
         Back = 'Merciful Cape', -- Elem 5
         Waist = 'Penitent\'s Rope',
         Legs = 'Mahatma Slops', -- INT 8, Emnity -4
-        Feet = 'Rostrum Pumps', -- INT 3, Fast Cast
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Dark
@@ -390,19 +401,20 @@ local sets = {
             INT:
     --]]-----------------------------------------------------------------------------------
     Dark = {
+        Sub = 'Bugard Strap +1',
         Ammo = 'Sweet Sachet',
         Head = 'Nashira Turban', -- MAcc 5, Emnity -5
         Neck = 'Philomath Stole',
         Ear1 = 'Abyssal Earring',
         Ear2 = 'Morion Earring',
         Body = 'Errant Hpl.', -- INT 10
-        Hands = 'Src. Gloves +1', -- Dark 12
-        Ring1 = 'Kshama Ring No.5', -- INT 3
-        Ring2 = 'Tamas Ring', --
+        Hands = 'Nashira Gages', -- MAcc 3, Enmity -4
+        Ring1 = 'Tamas Ring', -- INT 5
+        Ring2 = 'Snow Ring', -- INT 5
         Back = 'Merciful Cape', -- Dark 5
-        Waist = 'Sorcerer\'s Belt', -- INT 6
-        Legs = 'Wizard\'s Tonban',
-        Feet = 'Rostrum Pumps',
+        Waist = 'Penitent\'s Rope', -- INT 5
+        Legs = 'Mahatma Slops', -- INT 8
+        Feet = 'Errant Pigaches',
     },
 	--[[-----------------------------------------------------------------------------------
         Equipsets: Dark Essential
@@ -412,9 +424,8 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Dark_Essential = {
         Ear1 = 'Abyssal Earring', -- Dark 5
-        Hands = 'Src. Gloves +1', -- Dark 12
+        Hands = 'Nashira Gages', -- MAcc 3
         Back = 'Merciful Cape', -- Dark 5
-        Legs = 'Wizard\'s Tonban', -- Dark 15
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Stun
@@ -424,19 +435,20 @@ local sets = {
             Dark Skill:
     --]]-----------------------------------------------------------------------------------
     Stun = {
+        Sub = 'Bugard Strap +1',
         Ammo = 'Sweet Sachet',
         Head = 'Nashira Turban', -- MAcc 5, Emnity -5
         Neck = 'Philomath Stole',
         Ear1 = 'Morion Earring',
         Ear2 = 'Abyssal Earring',
         Body = 'Errant Hpl.', -- INT 10
-        Hands = 'Errant Cuffs', -- INT 5
+        Hands = 'Nashira Gages', -- MAcc 3, Haste 1%
         Ring1 = 'Tamas Ring',
-        Ring2 = 'Kshama Ring No.5', -- INT 3
+        Ring2 = 'Snow Ring', -- INT 5
         Back = 'Merciful Cape', -- Dark 5
-        Waist = 'Sorcerer\'s Belt', -- INT 6
-        Legs = 'Wizard\'s Tonban',
-        Feet = 'Rostrum Pumps',
+        Waist = 'Penitent\'s Rope', -- INT 5
+        Legs = 'Mahatma Slops', -- INT 8
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Healing
@@ -444,20 +456,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Healing = {
         -- Main = 'Light Staff', -- Cure Pot 10%
-        -- Sub = 'Beater\'s Aspis',
-        -- Ammo = 'Hedgehog Bomb',
+        Sub = 'Bugard Strap +1',
+        Ammo = 'Hedgehog Bomb', -- MP 30, Enmity -1
         Head = 'Nashira Turban', -- Emnity -5
         Neck = 'Justice Badge', -- MND 3
-        Ear1 = 'Geist Earring', -- MND 1
-        Ear2 = 'Geist Earring', -- MND 1
-        Body = 'Cleric\'s Bliaut', --
+        Ear1 = 'Static Earring', -- MND 2, MDB 2
+        Ear2 = 'Novia Earring', -- Enmity -7
+        Body = 'Errant Hpl.', -- MND 10
         Hands = 'Devotee\'s Mitts', -- MND 5
         Ring1 = 'Tamas Ring', -- MND 5
         Ring2 = 'Kshama Ring No.9', -- MND 3
         Back = 'Rainbow Cape', -- MND 3
         Waist = 'Penitent\'s Rope', -- MND 5
-        Legs = 'Cleric\'s Pantaln.', --
-        Feet = 'Sorcerer\'s Sabots', -- Conserve MP 5, Emnity -1
+        Legs = 'Mahatma Slops', -- MND 8
+        Feet = 'Errant Pigaches', -- MND 5
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Enhancing
@@ -468,22 +480,22 @@ local sets = {
         -- Head = 'Faerie Hairpin',
         Neck = 'Enhancing Torque',
         -- Ear1 = 'Loquac. Earring',
-        -- Ear2 = 'Magnetic Earring',
-        Body = 'Blessed Bliaut',
+        Ear2 = 'Augment. Earring', -- Enhancing 3
+        Body = 'Errant Hpl.', -- MND 10
         -- Hands = 'Devotee\'s Mitts',
         Ring1 = 'Tamas Ring',
         -- Ring2 = 'Ether Ring',
         Back = 'Merciful Cape', -- Enha 5
         Waist = 'Penitent\'s Rope', -- MND 5
         -- Legs = 'Mahatma Slops',
-        -- Feet = 'Mahatma Pigaches',
+        -- Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Stoneskin - Capped at 380
     --]]-----------------------------------------------------------------------------------
     Stoneskin = {
         -- Main = 'Kirin\'s Pole', -- MND 10
-        -- Sub = 'Beater\'s Aspis',
+        Sub = 'Bugard Strap +1',
         -- Ammo = 'Hedgehog Bomb',
         Head = 'Faerie Hairpin', -- MP 55
         Neck = 'Stone Gorget', -- Enhances Stoneskin
@@ -505,19 +517,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Rest_hMP = {
         Main = 'Pluto\'s Staff',
-        Ammo = 'Fortune Egg',
-        Head = 'Wizard\'s Petasos',
+        Sub = 'Bugard Strap +1',
+        Ammo = 'Hedgehog Bomb', -- MP 30
+        Head = 'Faerie Hairpin', -- MP 55
         Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Relaxing Earring', -- hMP 2
         Ear2 = 'Boroka Earring', -- hMP 1
         Body = 'Errant Hpl.', -- hMP 5
-        Hands = 'Src. Gloves +1', -- MP 24
+        Hands = 'Garden Bangles',
         Ring1 = 'Tamas Ring',
-        Ring2 = 'Kshama Ring No.9', -- MP 5
+        Ring2 = 'Ether Ring', -- MP 30
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Qiqirn Sash +1', -- hMP 3 MP 14
         Legs = 'Baron\'s Slops',
-        Feet = 'Rostrum Pumps',
+        Feet = 'Errant Pigaches',
     },
         --[[-----------------------------------------------------------------------------------
         Equipsets: Rest lv 50 cap
@@ -532,14 +545,14 @@ local sets = {
         Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Geist Earring', -- MP 5
         Ear2 = 'Boroka Earring', -- hMP 1
-        Body = 'Seer\'s Tunic', -- hMP 1 MP 8
+        Body = 'Ryl.Sqr. Robe', -- MP 10
         Hands = 'Devotee\'s Mitts', -- MP 8
         Ring1 = 'Tamas Ring', -- MP 20
         Ring2 = 'Kshama Ring No.9', -- MP 5
         Back = 'Skulker\'s Cape',
         Waist = 'Qiqirn Sash +1', -- hMP 3 MP 14
         Legs = 'Baron\'s Slops', -- hMP 1
-        Feet = 'Seer\'s Pumps', -- MP 4
+        Feet = 'Light Soleas',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Rest Max MP
@@ -548,19 +561,20 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     Rest_MaxMP = {
         Main = 'Pluto\'s Staff',
-        Ammo = 'Fortune Egg',
+        Sub = 'Bugard Strap +1',
+        Ammo = 'Hedgehog Bomb', -- MP 30
         Head = 'Faerie Hairpin', -- MP 55
         Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Relaxing Earring', -- hMP 2
         Ear2 = 'Boroka Earring', -- hMP 1
-        Body = 'Errant Hpl.', -- MND 10
+        Body = 'Errant Hpl.', -- hMP 5
         Hands = 'Zenith Mitts', -- MP 50
         Ring1 = 'Tamas Ring',
         Ring2 = 'Ether Ring', -- MP 30
         Back = 'Merciful Cape', -- MP 25
         Waist = 'Hierarch Belt', -- hMP 2 MP 48
         Legs = 'Baron\'s Slops', -- hMP 1
-        Feet = 'Rostrum Pumps',
+        Feet = 'Errant Pigaches',
 	},
     --[[-----------------------------------------------------------------------------------
         Equipsets: Enfeebling MND
@@ -568,10 +582,11 @@ local sets = {
             MND: 
     --]]-----------------------------------------------------------------------------------
     Enfeeb_Mind = {
-        -- Ammo = 'Hedgehog Bomb',
-        Head = 'Igqira Tiara',
+        Sub = 'Bugard Strap +1',
+        Ammo = 'Hedgehog Bomb',
+        Head = 'Nashira Turban', -- MAcc 5, Enmity -5
         Neck = 'Enfeebling Torque',
-        Ear1 = 'Geist Earring', -- MND 1
+        Ear1 = 'Static Earring', -- MND 2, MDB 2
         Ear2 = 'Abyssal Earring',
         Body = 'Errant Hpl.', -- MND 10
         Hands = 'Devotee\'s Mitts', -- MND 5
@@ -588,38 +603,40 @@ local sets = {
             INT: 
     --]]-----------------------------------------------------------------------------------
     Enfeeb_INT = {
+        Sub = 'Bugard Strap +1',
         Ammo = 'Sweet Sachet',
-        Head = 'Igqira Tiara',
+        Head = 'Nashira Turban', -- MAcc 5, Enmity -5
         Neck = 'Enfeebling Torque',
         Ear1 = 'Morion Earring',
         Ear2 = 'Abyssal Earring',
-        Body = 'Wizard\'s Coat',
+        Body = 'Errant Hpl.', -- INT 10
         Hands = 'Errant Cuffs', -- INT 5
         Ring1 = 'Tamas Ring',
-        Ring2 = 'Kshama Ring No.5', -- INT 3
+        Ring2 = 'Snow Ring', -- INT 5
         Back = 'Rainbow Cape',
-        Waist = 'Sorcerer\'s Belt', -- INT 6
+        Waist = 'Penitent\'s Rope', -- INT 5
         Legs = 'Mahatma Slops',
-        Feet = 'Rostrum Pumps',
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Max INT
             INT: 
     --]]-----------------------------------------------------------------------------------
     MaxINT = {
+        Sub = 'Bugard Strap +1',
         Ammo = 'Sweet Sachet',
-        Head = 'Wizard\'s Petasos',
+        Head = 'Nashira Turban',
         Neck = 'Philomath Stole',
         Ear1 = 'Morion Earring',
         Ear2 = 'Abyssal Earring',
         Body = 'Errant Hpl.', -- INT 10
         Hands = 'Errant Cuffs', -- INT 5
         Ring1 = 'Tamas Ring',
-        Ring2 = 'Kshama Ring No.5', -- INT 3
+        Ring2 = 'Snow Ring', -- INT 5
         Back = 'Rainbow Cape',
-        Waist = 'Sorcerer\'s Belt', -- INT 6
+        Waist = 'Penitent\'s Rope', -- INT 5
         Legs = 'Mahatma Slops',
-        Feet = 'Rostrum Pumps',
+        Feet = 'Errant Pigaches',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Fast Cast
@@ -627,19 +644,13 @@ local sets = {
     --]]-----------------------------------------------------------------------------------
     FastCast = {
         Ear1 = 'Loquac. Earring',
-        Feet = 'Rostrum Pumps',
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Conserve MP
-            Conserve MP: 9
+            Conserve MP: 
     --]]-----------------------------------------------------------------------------------
 	ConserveMP = {
-        -- Ammo = 'Sack of Dream Sand',
-        -- Ear1 = 'Magnetic Earring',
-        Body = 'Duende Cotehardie', -- Conserve MP 4
-        -- Back = 'Maledictor\'s Shawl',
-        -- Legs = 'Aries Subligar',
-        Feet = 'Sorcerer\'s Sabots', -- Conserve MP 5
+        Head = 'Nashira Turban', -- Haste 2%, SIRD 10%
     },
 
     --[[-----------------------------------------------------------------------------------
@@ -680,7 +691,6 @@ local sets = {
         Back = 'Skulker\'s Cape',
     },
     MagicBurst = {
-        Hands = 'Src. Gloves +1',
         Ear2 = 'Static Earring', -- MDB 2, MND 2, Magic Burst
     },
 	Teleport = {
@@ -731,8 +741,8 @@ local Idle = {
 	[2] = 'MP',
 	[3] = 'PDT',
 	[4] = 'MDT',
-    [5] = 'MDT_Wind',
-    [6] = 'MDT_Lightning'
+    [5] = 'MDT_Fafnir',
+    [6] = 'MDT_Behemoth'
 }
 local Helm = {
     [1] = 'Standard',
@@ -869,10 +879,17 @@ profile.HandleDefault = function()
 			if (Settings.Idle == 1) then
 				if (player.MainJobSync >= 61) then
 					gFunc.EquipSet(sets.Idle_Standard);
+					if (player.MainJobSync >= 72) then
+						gFunc.Equip('Ear2', 'Static Earring');
+						gFunc.Equip('Legs', 'Mahatma Slops');
+						gFunc.Equip('Feet', 'Errant Pigaches');
+					end
+					if (player.MainJobSync >= 73) then
+						gFunc.Equip('Back', 'Merciful Cape');
+					end
 					if (conquest:GetOutsideControl()) then
 						gFunc.Equip('Neck', 'Rep.Gold Medal');
-					end
-					if (environ.Time < 18.00 and environ.Time > 6.00) then
+					elseif (environ.Time < 18.00 and environ.Time > 6.00) then
 						gFunc.Equip('Neck', 'Fenrir\'s Torque');
 					end
 					if (environ.Time < 18.00 and environ.Time > 6.00) then
@@ -996,6 +1013,9 @@ profile.HandleMidcast = function()
         end
         if	(gcinclude.IntDebuffs:contains(action.Name)) then
             gFunc.EquipSet(sets.Enfeeb_INT);
+            if (player.MainJobSync < 74) then
+                gFunc.Equip('Ring2', 'Kshama Ring No.5');
+            end
         end
 		if (player.MainJobSync >= 51) then
 			gFunc.Equip('Main', gcinclude.ElementalStaff[action.Element]);
@@ -1019,6 +1039,9 @@ profile.HandleMidcast = function()
 		else
 			gFunc.EquipSet(sets.Elemental_Standard);
 		end
+		if (player.MainJobSync < 74) then
+			gFunc.Equip('Ring2', 'Kshama Ring No.5');
+		end
 		if (player.MainJobSync >= 51) then
 			gFunc.Equip('Main', gcinclude.ElementalStaff[action.Element]);
 		end
@@ -1032,10 +1055,14 @@ profile.HandleMidcast = function()
 	elseif (action.Skill == 'Dark Magic') then
 		if (action.Name == 'Stun') then
 			gFunc.EquipSet(sets.Stun);
-        elseif (action.Name == 'Drain') then
-            gFunc.EquipSet(gFunc.Combine(sets.Dark, sets.BombQueenRing));
+        elseif (action.Name == 'Drain' or action.Name == 'Aspir') then
+            gFunc.EquipSet(sets.Dark);
+            gFunc.Equip('Ring1', 'Overlord\'s Ring');
 		else
 			gFunc.EquipSet(sets.Dark);
+		end
+		if (player.MainJobSync < 74) then
+			gFunc.Equip('Ring2', 'Kshama Ring No.5');
 		end
 		if (player.MainJobSync >= 51) then
 			gFunc.Equip('main', ElementalStaff[action.Element]);
