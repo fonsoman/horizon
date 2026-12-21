@@ -276,16 +276,50 @@ local sets = {
         Back = 'Hexerei Cape',
         Waist = 'Penitent\'s Rope',
     },
-    Idle_MDT_Tiamat = {
-        Main = 'Water Staff',
+    Idle_MDT_Water = {
+        Main = 'Jupiter\'s Staff', -- Water +20
         Sub = 'Bugard Strap +1',
         Ammo = 'Fenrir\'s Stone',
-        Ear1 = 'Merman\'s Earring',
-        Ear2 = 'Merman\'s Earring',
+        Head = 'Green Ribbon +1', -- Water +10
+        Neck = 'Jeweled Collar', -- Water +10
+        Ear1 = 'Merman\'s Earring', -- MDT -2%
+        Ear2 = 'Merman\'s Earring', -- MDT -2%
+        Body = 'Magus Jubbah',
+        Hands = 'Garden Bangles',
+        Ring1 = 'Bomb Queen Ring', -- HP 75
+        Ring2 = 'Merman\'s Ring', -- MDT -4%
+        Back = 'Hexerei Cape', -- DT -3%
+        Waist = 'Lightning Belt', -- Water +20
+        Legs = 'Magus Shalwar',
+        Feet = 'Magus Charuqs',
+    },
+    Idle_MDT_Ice = {
+        Main = 'Vulcan\'s Staff', -- Ice +20
+        Sub = 'Bugard Strap +1',
+        Ammo = 'Fenrir\'s Stone',
+        Head = 'Green Ribbon +1', -- Ice +10
+        Neck = 'Jeweled Collar', -- Ice +10
+        Ear1 = 'Ruby Earring', -- Ice +10
+        Ear2 = 'Ruby Earring', -- Ice +10
+        Body = 'Magus Jubbah',
+        Hands = 'Garden Bangles',
+        Ring1 = 'Bomb Queen Ring', -- HP 75
+        Ring2 = 'Merman\'s Ring', -- MDT -4%
+        Back = 'Hexerei Cape', -- DT -3%
+        Waist = 'Fire Belt', -- Ice +20
+        Legs = 'Magus Shalwar',
+        Feet = 'Magus Charuqs',
+    },
+    Idle_MDT_Tiamat = {
+        Main = 'Water Staff', -- Fire +15
+        Sub = 'Bugard Strap +1',
+        Ammo = 'Fenrir\'s Stone',
+        Ear1 = 'Ruby Earring', -- Fire +10
+        Ear2 = 'Ruby Earring', -- Fire +10
         Ring1 = 'Merman\'s Ring',
         Ring2 = 'Merman\'s Ring',
         Back = 'Hexerei Cape',
-        Waist = 'Water Belt',
+        Waist = 'Water Belt', -- Fire +20
     },
     --[[-----------------------------------------------------------------------------------
         Equipsets: Resting
@@ -295,7 +329,7 @@ local sets = {
         Sub = 'Bugard Strap +1',
         Ammo = 'Hedgehog Bomb',
         Head = 'Faerie Hairpin',
-        Neck = 'Uggalepih Pendant',
+        Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Relaxing Earring', -- hMP 2
         Ear2 = 'Boroka Earring', -- hMP 1
         Body = 'Errant Hpl.', -- hMP 5
@@ -312,7 +346,7 @@ local sets = {
         Sub = 'Beater\'s Aspis',
         Ammo = 'Sweet Sachet',
         Head = 'Gold Hairpin',
-        Neck = 'Black Neckerchief',
+        Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Geist Earring',
         Ear2 = 'Morion Earring',
         Body = 'Seer\'s Tunic', -- hMP 1
@@ -346,7 +380,7 @@ local sets = {
         Sub = 'Bugard Strap +1',
         Ammo = 'Hedgehog Bomb',
         Head = 'Faerie Hairpin',
-        Neck = 'Uggalepih Pendant',
+        Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Loquac. Earring',
         Ear2 = 'Static Earring',
         Body = 'Magus Jubbah',
@@ -1425,6 +1459,10 @@ profile.HandleDefault = function()
                 gFunc.EquipSet(sets.Idle_MDT_Fafnir);
             elseif (environ.Area == "Attohwa Chasm") or (environ.Area == "Mount Zhayolm") then
                 gFunc.EquipSet(sets.Idle_MDT_Tiamat);
+            elseif (environ.Area == "Jugner Forest") then
+                gFunc.EquipSet(sets.Idle_MDT_Water);
+            elseif (environ.Area == "Uleguerand Range") then
+                gFunc.EquipSet(sets.Idle_MDT_Ice);
             else
                 gFunc.EquipSet(sets.Idle_MDT);
             end

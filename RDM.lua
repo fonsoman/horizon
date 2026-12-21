@@ -270,8 +270,54 @@ local sets = {
         Feet = 'Summoner\'s Pgch.',
     },
     --[[-----------------------------------------------------------------------------------
+        Equipsets: Idle MDT Water
+            Water Res:
+            MDT: -3%
+            MEVA:
+            INT:
+    --]]-----------------------------------------------------------------------------------
+    Idle_MDT_Water = {
+        Main = 'Jupiter\'s Staff', -- Water +20
+        Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
+        Head = 'Green Ribbon +1', -- Water +10
+        Neck = 'Jeweled Collar', -- Water +10
+        Ear1 = 'Merman\'s Earring', -- MDT -2%
+        Ear2 = 'Merman\'s Earring', -- MDT -2%
+        Body = 'Black Cotehardie', --
+        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
+        Ring1 = 'Bomb Queen Ring', -- HP 75
+        Ring2 = 'Merman\'s Ring', -- MDT -4%
+        Back = 'Hexerei Cape', -- DT -3%
+        Waist = 'Lightning Belt', -- Water +20
+        Legs = 'Mahatma Slops', -- INT +8
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
+    },
+    --[[-----------------------------------------------------------------------------------
+        Equipsets: Idle MDT Ice
+            Ice Res:
+            MDT: -3%
+            MEVA:
+            INT:
+    --]]-----------------------------------------------------------------------------------
+    Idle_MDT_Ice = {
+        Main = 'Vulcan\'s Staff', -- Ice +20
+        Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
+        Head = 'Green Ribbon +1', -- Ice +10
+        Neck = 'Jeweled Collar', -- Ice +10
+        Ear1 = 'Ruby Earring', -- Ice +10
+        Ear2 = 'Ruby Earring', -- Ice +10
+        Body = 'Black Cotehardie', --
+        Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
+        Ring1 = 'Bomb Queen Ring', -- HP 75
+        Ring2 = 'Merman\'s Ring', -- MDT -4%
+        Back = 'Hexerei Cape', -- DT -3%
+        Waist = 'Fire Belt', -- Ice +20
+        Legs = 'Mahatma Slops', -- INT +8
+        Feet = 'Herald\'s Gaiters', -- Movement speed 12%, MP 12, EVA 8
+    },
+    --[[-----------------------------------------------------------------------------------
         Equipsets: Idle MDT Tiamat
-            Lightning Res:
+            Fire Res:
             MDT: -3%
             MEVA:
             INT:
@@ -281,8 +327,8 @@ local sets = {
         Ammo = 'Fenrir\'s Stone', -- HP 30 or PEVA 10
         Head = 'Nashira Turban',
         Neck = 'Uggalepih Pendant',
-        Ear1 = 'Merman\'s Earring', -- MDT -2%
-        Ear2 = 'Merman\'s Earring', -- MDT -2%
+        Ear1 = 'Ruby Earring', -- Fire +10
+        Ear2 = 'Ruby Earring', -- Fire +10
         Body = 'Cleric\'s Bliaut', --
         Hands = 'Garden Bangles', -- DEF 12, HP 30, VIT 2, Daytime Regen
         Ring1 = 'Merman\'s Ring', -- MDT -4%
@@ -461,7 +507,7 @@ local sets = {
         Main = 'Pluto\'s Staff',
         Ammo = 'Fortune Egg',
         Head = 'Wizard\'s Petasos',
-        Neck = 'Checkered Scarf',
+        Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Relaxing Earring', -- hMP 2
         Ear2 = 'Boroka Earring', -- hMP 1
         Body = 'Errant Hpl.', -- hMP 5
@@ -483,7 +529,7 @@ local sets = {
         Sub = 'Beater\'s Aspis',
         Ammo = 'Fortune Egg', -- MP +1%
         Head = 'Gold Hairpin', -- MP 30
-        Neck = 'Black Neckerchief',
+        Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Geist Earring', -- MP 5
         Ear2 = 'Boroka Earring', -- hMP 1
         Body = 'Seer\'s Tunic', -- hMP 1 MP 8
@@ -504,7 +550,7 @@ local sets = {
         Main = 'Pluto\'s Staff',
         Ammo = 'Fortune Egg',
         Head = 'Faerie Hairpin', -- MP 55
-        Neck = 'Uggalepih Pendant',
+        Neck = 'Beak Necklace +1', -- hMP 2, MP 22
         Ear1 = 'Relaxing Earring', -- hMP 2
         Ear2 = 'Boroka Earring', -- hMP 1
         Body = 'Errant Hpl.', -- MND 10
@@ -852,8 +898,12 @@ profile.HandleDefault = function()
                     gFunc.EquipSet(sets.Idle_MDT_Behemoth);
                 elseif (environ.Area == "Dragon\'s Aery") then
                     gFunc.EquipSet(sets.Idle_MDT_Fafnir);
-                elseif (environ.Area == "Attohwa Chasm") then
+                elseif (environ.Area == "Attohwa Chasm") or (environ.Area == "Mount Zhayolm") then
                     gFunc.EquipSet(sets.Idle_MDT_Tiamat);
+                elseif (environ.Area == "Jugner Forest") then
+                    gFunc.EquipSet(sets.Idle_MDT_Water);
+                elseif (environ.Area == "Uleguerand Range") then
+                    gFunc.EquipSet(sets.Idle_MDT_Ice);
                 else
                     gFunc.EquipSet(sets.Idle_MDT);
                 end
